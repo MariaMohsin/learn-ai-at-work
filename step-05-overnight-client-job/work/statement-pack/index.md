@@ -80,3 +80,28 @@ I also listed the repository's file and folder names without opening any other s
 - **Currency.** The sources give none, so amounts have no currency symbol.
 - **Harbourline (C001).** I followed the brief and drafted no letter at all, although several of its invoices are in earlier reminder stages. See item 1 under Needs a person.
 - Nothing was committed or pushed.
+
+## Run record: scheduled check run
+
+**Finished:** 12 December 2026, 09:36 UTC. This run was scheduled for 11 December 2026, 18:00 UTC, and started late.
+
+**What happened:** the pack and the run record above (11 December, 11:54 UTC) were already here. I checked them instead of rewriting them. I changed no statement, reminder, table row or item under Needs a person; this section is the only addition.
+
+**Files read:**
+
+- `AGENTS.md` (for working rules only, not for facts or figures)
+- `step-05-overnight-client-job/work/brief.md`
+- `step-02-three-deliverables/work/claude/figures.csv`
+- `copperleaf/customers.csv`
+- `copperleaf/policies/credit-and-collections-policy.md`
+- `index.md` and the nine customer files in this folder
+
+I also listed the repository's file and folder names without opening any other source.
+
+**Checks done:** recalculated by script from a typed copy of the figures and credit limits, then compared with the pack by eye. The same nine customers are overdue, each has one file and one index row, and balance, overdue, disputed and reminder totals and stages agree. Days overdue agree with the due dates, and due dates are 30 days after invoice dates. Only C001 meets a hold trigger. No customer is over its credit limit. No disputed invoice and no invoice under 7 days overdue appears in a reminder. No errors found.
+
+**Not sure of:**
+
+- The points in the run record above and under Needs a person still stand, including whether Harbourline (C001) should also get a final notice.
+- The typed copy used for the check could itself contain a typing slip, although it agreed with the pack.
+- This run had no command line access to the folder, so I did not check what Git shows as committed or changed. I ran no Git commands.

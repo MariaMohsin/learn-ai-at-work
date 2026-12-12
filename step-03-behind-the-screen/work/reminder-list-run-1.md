@@ -1,4 +1,4 @@
-Sources: `step-02-three-deliverables/work/claude/figures.csv` (open items) and `copperleaf/policies/credit-and-collections-policy.md` version 4.0 (effective 1 March 2026), sections 4, 5 and 6.2. Prepared by a scheduled run on 10 December 2026, as of Monday 2 November 2026.
+Sources: `step-02-three-deliverables/work/claude/figures.csv` (open items) and `copperleaf/policies/credit-and-collections-policy.md` version 4.0 (effective 1 March 2026), sections 4, 5 and 6.2. Prepared by a scheduled run on 11 December 2026 (last rechecked on 12 December 2026 at about 09:15 UTC against unchanged inputs), as of Monday 2 November 2026.
 
 # Copperleaf Supply: draft payment reminder list, as of 2 November 2026
 
@@ -41,5 +41,5 @@ Each invoice is shown at the **highest stage it has reached** under policy 5.1: 
 
 - **Harbourline Hotels Group (C001) is the urgent account.** It has 5 overdue invoices and is at a different stage on each one. INV-4141 at 72 days meets the hold trigger in 4.1 (more than 60 days overdue). The Credit Controller proposes the hold and the Finance Manager approves it (4.3). If Harbourline's credit limit is above 10,000, the Owner must be told the same day. I couldn't check that limit, because limits are held in `customers.csv` (3.2), which this run was not given.
 - **The 10-percent-over-limit hold trigger was not checked**, for the same reason.
-- **INV-4220 (Riverside Deli):** before sending, confirm against the ledger that no payment has arrived (policy 5.2). A payment may have been received but not yet matched.
+- **INV-4220 (Riverside Deli):** before sending, confirm against the ledger that no payment has arrived (policy 5.2). A payment may have been received but not yet matched: `step-01-first-whole-job/work/claude/payment-matches.csv` lists PAY-9037 (495.46, reference 'OCT STATEMENT') as unconfirmed, not part of this run's two input files.
 - Figures are only as current as `figures.csv`. Any payment, credit or dispute recorded after that file was made must be checked against the ledger before anything is sent (5.2).
