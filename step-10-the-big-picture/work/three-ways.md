@@ -1,0 +1,9 @@
+# One job, three ways: find the payments that need a person
+
+The rungs are those of the ladder of interaction in the book's [Preface](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction).
+
+| Way | What I typed | What came back | Rung of the ladder | What my job became |
+| --- | --- | --- | --- | --- |
+| Chatbot question | *Not asked in this thread. To fill in from an ordinary chat outside the project.* | *To fill in.* | Chatbot: I hand over a message and get a reply. | Asking. I would still have to apply the answer to the payments myself. |
+| Delegated task | "Using copperleaf/payments-week-44.csv, copperleaf/invoices.csv and section 8 of the policy, list last week's payments that need a person, with the reason for each. Save nothing; just show me." | A list of 7 of the 42 payments, each with its reason and a contact-by date. PAY-9038, one payment for two invoices, was noted as left off. A part payment (PAY-9035) was included for me to judge, because section 8 does not cover it. Nothing was saved. | Agent: I hand over a task and get a finished output. | Checking the list against the files and the policy. |
+| Standing responsibility | "Describe, in under 200 words, how \"find the payments that need a person\" would work as a standing responsibility of an AI worker at Copperleaf: what would start it each week, what it would read, what it may and may not do, who checks it and who it answers to. Don't set anything up." | A description only; nothing was set up. It starts each Monday when the payments file arrives; reads the payments, invoices, customer names and IDs, and policy sections 8 and 11; may match, list and draft; may not send, move money, change records or guess; Ben checks it and it answers to Rosa. | AI Worker: I hand over a role and get recurring results, with evidence. This row describes that rung; the worker is not running. | Setting limits and reviewing. |
