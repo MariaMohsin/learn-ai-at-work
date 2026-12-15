@@ -1,0 +1,43 @@
+payment_id,payer,reference,amount,result,invoice_or_reason
+PAY-9020,Golden Crust Bakery,INV-4240,259.83,matched,INV-4240
+PAY-9023,Driftwood Beach Café,INV-4227,186.25,matched,INV-4227
+PAY-9024,Quarry Lane Café,INV-4239,174.97,matched,INV-4239
+PAY-9028,Brickyard Bistro,INV-4264,1318.72,matched,INV-4264
+PAY-9034,Riverside Deli,INV-4181,221.09,matched,INV-4181
+PAY-9001,Sunny Side Diner,INV-4215,792.45,matched,INV-4215
+PAY-9002,Bluebell Tea House,INV-4258,401.77,matched,INV-4258
+PAY-9003,Peppercorn Noodle Bar,INV-4216,520.91,matched,INV-4216
+PAY-9004,Greenway Office Cafés,INV-4255,1637.58,matched,INV-4255
+PAY-9006,Corner Cup Coffee Co.,INV-4260,467.51,matched,INV-4260
+PAY-9008,Lakeview Conference Centre,INV-4252,1075.65,matched,INV-4252
+PAY-9014,Peppercorn Noodle Bar,INV-4243,852.14,matched,INV-4243
+PAY-9021,Olive & Thyme Kitchen,INV-4257,1224.34,matched,INV-4257
+PAY-9022,Brickyard Bistro,INV-4200,1271.27,matched,INV-4200
+PAY-9027,Ember Grill House,INV-4187,1467.27,matched,INV-4187
+PAY-9029,Golden Crust Bakery,INV-4244,615.76,matched,INV-4244
+PAY-9030,Hilltop Golf Club,INV-4254,734.17,matched,INV-4254
+PAY-9032,Little Fern Café,INV-4228,156.56,matched,INV-4228
+PAY-9007,Station Square Kiosks,INV-4235,270.69,matched,INV-4235
+PAY-9013,Riverside Deli,INV-4210,186.43,matched,INV-4210
+PAY-9015,Quarry Lane Café,INV-4232,218.28,matched,INV-4232
+PAY-9025,Greenway Office Cafés,INV-4236,773.06,matched,INV-4236
+PAY-9005,Tall Pines Lodge,INV-4259,1678.28,matched,INV-4259
+PAY-9010,Maple Court Care Home,INV-4226,1536.39,matched,INV-4226
+PAY-9011,Northfield Canteen Services,INV-4248,1946.95,matched,INV-4248
+PAY-9012,Tall Pines Lodge,INV-4253,941.76,matched,INV-4253
+PAY-9016,Station Square Kiosks,INV-4118,511.09,matched,INV-4118
+PAY-9019,Sunny Side Diner,INV-4246,765.27,matched,INV-4246
+PAY-9031,Hilltop Golf Club,INV-4230,566.42,matched,INV-4230
+PAY-9033,Mango Street Eatery,INV-4267,542.52,matched,INV-4267
+PAY-9038,Westgate College Catering,INV-4256 INV-4197,2838.61,matched,INV-4256 (1442.92) + INV-4197 (1395.69)
+PAY-9009,Hilltop Golf Club,INV-4241,881.14,matched,INV-4241
+PAY-9017,Driftwood Beach Café,INV-4229,469.86,matched,INV-4229
+PAY-9018,Seven Bridges Hostel,INV-4249,696.54,matched,INV-4249
+PAY-9026,Morning Tide Coffee,INV-4263,421.62,matched,INV-4263
+PAY-9039,Sunny Side Diner,INV-4215,792.45,unallocated,duplicate of PAY-9001
+PAY-9040,Quarry Lane Café,INV-4122,152.91,unallocated,invoice already Paid
+PAY-9035,Bluebell Tea House,INV-4247,50.49,unallocated,part payment of 100.99
+PAY-9036,Station Square Kiosks,INV-4242,401.05,unallocated,overpayment of 120.00 on 281.05
+PAY-9037,Riverside Deli,OCT STATEMENT,495.46,unallocated,no invoice reference
+PAY-9041,KESTREL EVENTS LTD,KESTREL 2211,640.00,unallocated,payer not a customer; no matching invoice
+PAY-9042,Little Fern Café,INV-9999,212.40,unallocated,reference is not an invoice
