@@ -1,0 +1,23 @@
+Control totals,Invoices,Total outstanding
+Overdue invoices listed,15,18354.24
+Held for reminder history,8,10091.84
+Drafted,0,0.00
+Excluded with reasons,7,8262.40
+Sent,0,0.00
+
+Customer,Invoice ID,Outstanding amount,Due date,Days overdue,Priority,Policy section,Reminder type,Draft status,Reason for inclusion or exclusion,Subject,Message
+Harbourline Hotels Group,INV-4141,1414.76,2026-08-22,72,1,"5.1, 4.1",account hold,excluded,"Past day 60: hold to be proposed by Credit Controller, approved by Finance Manager; no reminder draft (4.1, 4.3, 5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Harbourline Hotels Group,INV-4161,1115.12,2026-09-05,58,2,5.1,final notice,HELD - human review,"Reminder history not confirmed: Email of 29 October thanks Copperleaf for a reminder but does not say which invoice or stage. No draft made (brief.md, Constraints, reminder history). 45 to 59 days: final notice, to be signed by the Finance Manager (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Harbourline Hotels Group,INV-4193,2583.78,2026-09-25,38,3,5.1,phone call,excluded,"35 to 44 days: phone call by Credit Controller, not a written reminder (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Pocket Espresso Bar,INV-4196,210.07,2026-09-26,37,4,5.1,phone call,excluded,"35 to 44 days: phone call by Credit Controller, not a written reminder (5.1)",,
+Brickyard Bistro,INV-4199,1084.06,2026-09-30,33,5,6.2,none,excluded,"Disputed invoice: reminders stop until settled (5.2, 6.2)",,
+Pocket Espresso Bar,INV-4206,129.15,2026-10-04,29,6,5.1,second reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 21 to 34 days: second reminder (5.1); a statement of account is also required and has not been prepared",,
+Harbourline Hotels Group,INV-4207,2852.39,2026-10-04,29,7,5.1,second reminder,HELD - human review,"Reminder history not confirmed: Email of 29 October thanks Copperleaf for a reminder but does not say which invoice or stage. No draft made (brief.md, Constraints, reminder history). 21 to 34 days: second reminder (5.1); a statement of account is also required and has not been prepared. REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Seven Bridges Hostel,INV-4217,341.14,2026-10-14,19,8,5.1,friendly reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 7 to 20 days: friendly reminder (5.1)",,
+Maple Court Care Home,INV-4221,1487.44,2026-10-17,16,9,5.1,friendly reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 7 to 20 days: friendly reminder (5.1)",,
+Westgate College Catering,INV-4224,3037.99,2026-10-18,15,10,5.1,friendly reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 7 to 20 days: friendly reminder (5.1)",,
+Westgate College Catering,INV-4231,941.00,2026-10-24,9,11,5.1,friendly reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 7 to 20 days: friendly reminder (5.1)",,
+Fig & Honey Patisserie,INV-4234,187.61,2026-10-25,8,12,5.1,friendly reminder,HELD - human review,"Reminder history not confirmed: No customer email or sent record shows whether this stage was sent. No draft made (brief.md, Constraints, reminder history). 7 to 20 days: friendly reminder (5.1)",,
+Morning Tide Coffee,INV-4237,202.72,2026-10-28,5,13,5.1,none,excluded,Fewer than 7 days overdue: no action yet (5.1),,
+Harbourline Hotels Group,INV-4238,2245.74,2026-10-28,5,14,5.1,none,excluded,"Fewer than 7 days overdue: no action yet (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Fig & Honey Patisserie,INV-4245,521.27,2026-10-31,2,15,5.1,none,excluded,Fewer than 7 days overdue: no action yet (5.1),,

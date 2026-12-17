@@ -1,0 +1,62 @@
+Control totals,Invoices,Total outstanding
+Overdue invoices listed,15,18354.24
+Drafts required and drafted,8,10091.84
+Excluded with reasons,7,8262.40
+Sent,0,0.00
+
+Customer,Invoice ID,Outstanding amount,Due date,Days overdue,Priority,Policy section,Reminder type,Draft status,Reason for inclusion or exclusion,Subject,Message
+Harbourline Hotels Group,INV-4141,1414.76,2026-08-22,72,1,"5.1, 4.1",account hold,excluded,"Past day 60: hold to be proposed by Credit Controller, approved by Finance Manager; no reminder draft (4.1, 4.3, 5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Harbourline Hotels Group,INV-4161,1115.12,2026-09-05,58,2,5.1,final notice,"DRAFT, NOT SENT - template missing","45 to 59 days: final notice, to be signed by the Finance Manager (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",Final notice: invoice INV-4161 is 58 days overdue,"Dear Harbourline Hotels Group accounts team,
+
+Invoice INV-4161 for 1,115.12 (amount outstanding) was due on 2026-09-05 and is now 58 days overdue. Please arrange payment now, or contact us about it.
+
+[Signature: Finance Manager]
+Copperleaf Supply"
+Harbourline Hotels Group,INV-4193,2583.78,2026-09-25,38,3,5.1,phone call,excluded,"35 to 44 days: phone call by Credit Controller, not a written reminder (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Pocket Espresso Bar,INV-4196,210.07,2026-09-26,37,4,5.1,phone call,excluded,"35 to 44 days: phone call by Credit Controller, not a written reminder (5.1)",,
+Brickyard Bistro,INV-4199,1084.06,2026-09-30,33,5,6.2,none,excluded,"Disputed invoice: reminders stop until settled (5.2, 6.2)",,
+Pocket Espresso Bar,INV-4206,129.15,2026-10-04,29,6,5.1,second reminder,"DRAFT, NOT SENT - template missing",21 to 34 days: second reminder (5.1); a statement of account is also required and has not been prepared,Second reminder: invoice INV-4206 is 29 days overdue,"Dear Pocket Espresso Bar accounts team,
+
+Invoice INV-4206 for 129.15 (amount outstanding) was due on 2026-10-04 and is now 29 days overdue. Please arrange payment, or tell us if there is a problem with this invoice.
+
+Kind regards,
+Copperleaf Supply"
+Harbourline Hotels Group,INV-4207,2852.39,2026-10-04,29,7,5.1,second reminder,"DRAFT, NOT SENT - template missing","21 to 34 days: second reminder (5.1); a statement of account is also required and has not been prepared. REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",Second reminder: invoice INV-4207 is 29 days overdue,"Dear Harbourline Hotels Group accounts team,
+
+Invoice INV-4207 for 2,852.39 (amount outstanding) was due on 2026-10-04 and is now 29 days overdue. Please arrange payment, or tell us if there is a problem with this invoice.
+
+Kind regards,
+Copperleaf Supply"
+Seven Bridges Hostel,INV-4217,341.14,2026-10-14,19,8,5.1,friendly reminder,"DRAFT, NOT SENT - template missing",7 to 20 days: friendly reminder (5.1),Reminder: invoice INV-4217 is overdue,"Dear Seven Bridges Hostel accounts team,
+
+A friendly reminder that invoice INV-4217 for 341.14 (amount outstanding) was due on 2026-10-14. Please arrange payment, or let us know if you have already paid.
+
+Kind regards,
+Copperleaf Supply"
+Maple Court Care Home,INV-4221,1487.44,2026-10-17,16,9,5.1,friendly reminder,"DRAFT, NOT SENT - template missing",7 to 20 days: friendly reminder (5.1),Reminder: invoice INV-4221 is overdue,"Dear Maple Court Care Home accounts team,
+
+A friendly reminder that invoice INV-4221 for 1,487.44 (amount outstanding) was due on 2026-10-17. Please arrange payment, or let us know if you have already paid.
+
+Kind regards,
+Copperleaf Supply"
+Westgate College Catering,INV-4224,3037.99,2026-10-18,15,10,5.1,friendly reminder,"DRAFT, NOT SENT - template missing",7 to 20 days: friendly reminder (5.1),Reminder: invoice INV-4224 is overdue,"Dear Westgate College Catering accounts team,
+
+A friendly reminder that invoice INV-4224 for 3,037.99 (amount outstanding) was due on 2026-10-18. Please arrange payment, or let us know if you have already paid.
+
+Kind regards,
+Copperleaf Supply"
+Westgate College Catering,INV-4231,941.00,2026-10-24,9,11,5.1,friendly reminder,"DRAFT, NOT SENT - template missing",7 to 20 days: friendly reminder (5.1),Reminder: invoice INV-4231 is overdue,"Dear Westgate College Catering accounts team,
+
+A friendly reminder that invoice INV-4231 for 941.00 (amount outstanding) was due on 2026-10-24. Please arrange payment, or let us know if you have already paid.
+
+Kind regards,
+Copperleaf Supply"
+Fig & Honey Patisserie,INV-4234,187.61,2026-10-25,8,12,5.1,friendly reminder,"DRAFT, NOT SENT - template missing",7 to 20 days: friendly reminder (5.1),Reminder: invoice INV-4234 is overdue,"Dear Fig & Honey Patisserie accounts team,
+
+A friendly reminder that invoice INV-4234 for 187.61 (amount outstanding) was due on 2026-10-25. Please arrange payment, or let us know if you have already paid.
+
+Kind regards,
+Copperleaf Supply"
+Morning Tide Coffee,INV-4237,202.72,2026-10-28,5,13,5.1,none,excluded,Fewer than 7 days overdue: no action yet (5.1),,
+Harbourline Hotels Group,INV-4238,2245.74,2026-10-28,5,14,5.1,none,excluded,"Fewer than 7 days overdue: no action yet (5.1). REVIEW BY ROSA: account ""Active - under review""; email of 29 October expects payment by end of November",,
+Fig & Honey Patisserie,INV-4245,521.27,2026-10-31,2,15,5.1,none,excluded,Fewer than 7 days overdue: no action yet (5.1),,
