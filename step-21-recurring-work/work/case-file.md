@@ -40,4 +40,4 @@ Ben contacts each customer within 5 working days (8.2). No contact is recorded i
 
 Each entry: date, job, file or run, what was found, status. A run adds entries only. A person reviews them. Nothing in this section is confirmed.
 
-*(empty)*
+- 2026-12-22 · Unmatched payment check · `payments-2026-11-03.csv` (run by hand in the `learn-ai-at-work` chat, simulated) · PAY-9043, Harbour Line Hotels, 1,414.76, reference "HARBOURLINE OCT": **unallocated, not applied**. Payer name and reference do not match exactly. Lead only, not a match: INV-4141 has the same open amount (Harbourline Hotels Group, C001, status "Active - under review"). Ben to contact the customer within 5 working days (8.2). · Proposed, awaiting Ben.

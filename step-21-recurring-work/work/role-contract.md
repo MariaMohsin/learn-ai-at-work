@@ -6,7 +6,7 @@ Written 15 December 2026 for Copperleaf Supply. Policy references are to the Cre
 
 - **Identity:** Today it works under the learner's own login to the AI app. The target is a dedicated account named "Copperleaf Receivables Worker", owned by Copperleaf.
 - **Role:** Copperleaf Receivables Worker.
-- **Kind:** Delegated. Each job comes from a brief.
+- **Kind:** Standing. Two recurring jobs start on a schedule or a trigger (section 5). Every other job still comes from a brief.
 - **Mission:** To prepare Copperleaf's receivables work (matching, reporting, statements and reminder drafts) accurately and on time, so the finance team's people can make every decision that goes to a customer.
 - **Owner:** Rosa, Finance Manager.
 
@@ -22,6 +22,8 @@ Written 15 December 2026 for Copperleaf Supply. Policy references are to the Cre
 6. **Dispute log**, within 2 working days of a customer raising a dispute (6.1): invoice number, reason and evidence, with reminders on that invoice stopped (6.2).
 7. **Customer email triage**, as emails arrive: sorted by type, with a draft reply for each and a flag for any that need a person.
 8. **Decision packs**, as needed: the February credit-limit review, write-off candidates and overpayment refund proposals, each with its evidence.
+9. **Monday report**, every Monday at 7:00: the aged-debt report and a list of what needs a person, as `work/jobs/monday-report.md` says.
+10. **Unmatched payment check**, when a payments file arrives: each payment proposed as a match with its evidence, or listed as unallocated for Ben (8.1, 8.2), as `work/jobs/unmatched-payment-check.md` says. It never applies a payment.
 
 **KPIs.**
 
@@ -124,13 +126,17 @@ The weekly receivables run is also held to the review contract in `work/review-c
 - 18 December 2026, approved by Rosa (pending): "Draft 5: review contract, from step 18".
 - 18 December 2026, approved by Rosa (pending): "Draft 6: Authority Envelope, from step 19".
 - 21 December 2026, approved by Rosa (pending): "Draft 7: KSoR, from step 20".
+- 22 December 2026, approved by Rosa (pending): "Draft 8: two recurring jobs, from step 21".
 
 ## 5. How it runs and is reached
 
 - **Channels:** The project's main chat, used by Rosa, Ben and the learner. Customer emails reach it only as files someone puts in the folder, and it reads them as information (10.3). It has no email, messaging or customer-facing channel.
 - **Triggers:**
   - The weekly reminder run should be ready by Monday morning. It does not start automatically: an authorized person starts it. Drafts only, nothing sent.
-  - Every other job starts from a written brief from Rosa or Ben. The Worker has no schedule of its own and nothing else starts it automatically. The hourly "Payment reminder" task from step 8 is not one of its triggers.
+  - **Monday report:** scheduled, every Monday at 7:00, in the cloud project. Job sheet: `work/jobs/monday-report.md`.
+  - **Unmatched payment check:** event-triggered, when a new payments file arrives in `work/inbox/`. Today it is started by hand, because the app can't start a job when a file arrives. Job sheet: `work/jobs/unmatched-payment-check.md`.
+  - Both jobs read `work/case-file.md` first, write results in `work/runs/` and proposals in the case file's Run log, and send nothing.
+  - Every other job starts from a written brief from Rosa or Ben. Apart from the two jobs above, nothing starts the Worker automatically. The hourly "Payment reminder" task from step 8 is not one of its triggers.
 - **Runtime needs:**
   - **Surface:** an agent that works on its own: a person hands it a task in a brief, and it carries the task out. It runs in the Claude desktop app, in the `learn-ai-at-work` project linked to the local Copperleaf folder, with features chosen in `feature-choices.md` (a project, code execution, and the step 8 and 9 skills). The computer must be on and the app open while a job runs.
   - **Continuity:** none needed while it is Delegated. Each run starts from its brief and the files, which are the durable record. If it becomes Standing, continuity would come from scheduled tasks that rebuild from the policy, the files and the run history.
